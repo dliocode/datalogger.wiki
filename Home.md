@@ -1,4 +1,4 @@
-![DataLogger](https://user-images.githubusercontent.com/54585337/190858387-090d0a47-78a7-40d4-8954-7e91d0fd6602.png)
+![DataLogger](https://user-images.githubusercontent.com/54585337/190859789-d5c648fb-39fd-4887-acbe-d6322f74bd9f.png)
 
 ## ⚙️ Instalação
 
