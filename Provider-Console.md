@@ -4,7 +4,7 @@
 
 ![Console](https://user-images.githubusercontent.com/54585337/190860632-a9348abb-2f3b-4096-9fbc-78a3ada4283f.png)
 
-## Operações
+## Configurações
 
 ```UseColorInConsole``` 
 - É utilizado para mostrar as cores no console.
@@ -19,7 +19,7 @@
 - {2} => Defini a cor do background.
 - {3} => Defini a cor do foreground.
 
-## **Sample**: 
+## Sample 
 
 ```
 program ProviderConsole;
