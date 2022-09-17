@@ -40,7 +40,7 @@ Aqui temos uma lista de todos os _providers_ disponíveis:
 | Nome | Uses | Informações | 
  | ------ | ------ | --------- | 
  | [Axiom](https://axiom.co/) | DataLogger.Provider.Axiom | [Axiom]() | 
- | Console | DataLogger.Provider.Console | [Console]() | 
+ | Console | DataLogger.Provider.Console | [Console](https://github.com/dliocode/datalogger/wiki/Provider-Console) | 
  | CSV | DataLogger.Provider.CSV | [CSV]() |  
  | [Datadog](https://www.datadoghq.com/) | DataLogger.Provider.Datadog | [Datadog]() |  
  | [Datalust](https://datalust.co/) | DataLogger.Provider.Datalust | [Datalust]() |  
